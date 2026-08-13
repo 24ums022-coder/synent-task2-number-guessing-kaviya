@@ -1,0 +1,26 @@
+# Number Guessing Game
+
+## Objective
+A simple Python game where the user tries to guess a randomly generated number.
+
+## Features
+- Generates a random number between 1 and 100
+- Allows multiple attempts
+- Gives "Too high" or "Too low" hints
+- Counts the number of attempts
+- Ends when the correct number is guessed
+
+## How to Run
+Run the `number_guessing.py` file using Python.
+
+## Example
+Guess a number (1-100): 50
+Too low!
+
+Guess a number (1-100): 75
+Too high!
+
+Guess a number (1-100): 63
+Correct!
+
+You got it in 3 attempts.
